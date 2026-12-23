@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Motion"
+  short_description: "Make cinematic launch films with frame-synced sound"
+  default_prompt: "Use $astra-motion to turn my screenshots and product brief into a short launch film with a kinetic reveal, sound design, and a checked MP4."

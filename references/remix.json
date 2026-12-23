@@ -1,0 +1,17 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "shots": [
+    {"src": "../assets/build-me-a-world.mp4", "in_frame": 0,   "frames": 202},
+    {"src": "../assets/build-me-a-world.mp4", "in_frame": 202, "frames": 42},
+    {"src": "../assets/build-me-a-world.mp4", "in_frame": 244, "frames": 51},
+    {"src": "../assets/build-me-a-world.mp4", "in_frame": 295, "frames": 42},
+    {"src": "../assets/build-me-a-world.mp4", "in_frame": 337, "frames": 43},
+    {"src": "../assets/build-me-a-world.mp4", "in_frame": 380, "frames": 28},
+    {"src": "../assets/build-me-a-world.mp4", "in_frame": 408, "frames": 30}
+  ],
+  "audio": [
+    {"src": "../assets/build-me-a-world.mp4", "at_frame": 276, "hit_seconds": 11.5}
+  ]
+}

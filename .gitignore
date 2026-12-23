@@ -1,0 +1,13 @@
+.review/
+.venv/
+.ruff_cache/
+__pycache__/
+*.pyc
+.DS_Store
+*.dat
+.env*
+*.m4a
+*.wav
+work/
+checks/
+exports/

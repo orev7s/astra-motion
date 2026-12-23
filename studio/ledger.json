@@ -1,0 +1,153 @@
+{
+  "fps": 24,
+  "frames": 438,
+  "size": [
+    1920,
+    1080
+  ],
+  "seams": [
+    {
+      "id": "calendar",
+      "frame": 0,
+      "cut": 0,
+      "type": "start",
+      "carrier": "type on the centre baseline",
+      "copy": "In 2027"
+    },
+    {
+      "id": "tracking",
+      "frame": 28,
+      "cut": 1.1666666667,
+      "type": "morph",
+      "carrier": "last rolling digit, forward",
+      "copy": "In 2027"
+    },
+    {
+      "id": "prompt",
+      "frame": 43,
+      "cut": 1.7916666667,
+      "type": "match-cut",
+      "carrier": "type on the centre baseline",
+      "copy": "Build me a world."
+    },
+    {
+      "id": "news",
+      "frame": 88,
+      "cut": 3.6666666667,
+      "type": "morph",
+      "carrier": "pixels of the prompt resolve to a headline",
+      "copy": "Four AI labs dropped new models."
+    },
+    {
+      "id": "cascade",
+      "frame": 115,
+      "cut": 4.7916666667,
+      "type": "match-cut",
+      "carrier": "A stack of launch windows peels off the headline, bending edge to edge into a continuous loop of web pages."
+    },
+    {
+      "id": "all",
+      "frame": 147,
+      "cut": 6.125,
+      "type": "morph",
+      "carrier": "Push through the opening of the knot into the white letter lattice.",
+      "copy": "ALL"
+    },
+    {
+      "id": "eye",
+      "frame": 164,
+      "cut": 6.8333333333,
+      "type": "morph",
+      "carrier": "webpage montage in the iris",
+      "copy": "on the same"
+    },
+    {
+      "id": "day",
+      "frame": 187,
+      "cut": 7.7916666667,
+      "type": "match-cut",
+      "carrier": "glyph lattice over the pupil",
+      "copy": "day."
+    },
+    {
+      "id": "openai",
+      "frame": 202,
+      "cut": 8.4166666667,
+      "type": "morph",
+      "carrier": "The dots in day. grow into live browser windows. Their edges trace GPT-7, and the camera aims for the P.",
+      "copy": "GPT-7"
+    },
+    {
+      "id": "planet",
+      "frame": 221,
+      "cut": 9.2083333333,
+      "type": "morph",
+      "carrier": "The view through the P fills the frame. The windows flip into the mountain and water tiles below the lens.",
+      "copy": "built the planet."
+    },
+    {
+      "id": "gemini",
+      "frame": 244,
+      "cut": 10.1666666667,
+      "type": "morph",
+      "carrier": "The lakeside letters hinge into Gemini 5 Ultra. The four-point reflection lights up the water, winds back and takes flight.",
+      "copy": "Gemini 5 Ultra"
+    },
+    {
+      "id": "sky",
+      "frame": 263,
+      "cut": 10.9583333333,
+      "type": "morph",
+      "carrier": "The comet skims the lake and climbs. Its shock lights the lettering and reflects the sky in the water.",
+      "copy": "lit the sky."
+    },
+    {
+      "id": "claude",
+      "frame": 295,
+      "cut": 12.2916666667,
+      "type": "morph",
+      "carrier": "The cursor catches the bright remnant and pulls it into a warm sun over the same mountains.",
+      "copy": "Claude Opus 6"
+    },
+    {
+      "id": "history",
+      "frame": 312,
+      "cut": 13.0,
+      "type": "morph",
+      "carrier": "The moving sun sweeps the valley through frost, the ice thaws, and the warm rays set behind the trees.",
+      "copy": "wrote its history."
+    },
+    {
+      "id": "xai",
+      "frame": 337,
+      "cut": 14.0416666667,
+      "type": "morph",
+      "carrier": "The camera rises from Claude’s sunset. An xAI reflection scans the valley into a map and the model name follows the water.",
+      "copy": "xAI’s Grok 6"
+    },
+    {
+      "id": "inside",
+      "frame": 357,
+      "cut": 14.875,
+      "type": "morph",
+      "carrier": "One YOU lock lands on the kayak. The camera descends past the letters on the lake and drops into the cockpit.",
+      "copy": "put me inside."
+    },
+    {
+      "id": "twist",
+      "frame": 380,
+      "cut": 15.8333333333,
+      "type": "match-cut",
+      "carrier": "The same tracking corners lock onto the first letter of It knew my name.",
+      "copy": "It knew my name."
+    },
+    {
+      "id": "credit",
+      "frame": 408,
+      "cut": 17,
+      "type": "match-cut",
+      "carrier": "centred black and white type",
+      "copy": "These releases are fictional."
+    }
+  ]
+}
